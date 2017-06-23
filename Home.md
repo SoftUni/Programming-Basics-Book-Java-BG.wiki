@@ -4,4 +4,4 @@
 
 * Разгледайте [ресурсите от курса "Основи на програмирането"](https://github.com/SoftUni/Programming-Basics-Book-Java-BG/tree/master/resources).
 
-* Разгледайте [речник на термините](https://github.com/SoftUni/Programming-Basics-Book-Java-BG/wiki/%D0%A0%D0%B5%D1%87%D0%BD%D0%B8%D0%BA-%D0%BD%D0%B0-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B8%D1%82%D0%B5)
+* Разгледайте [речник на термините](https://github.com/SoftUni/Programming-Basics-Book-Java-BG/wiki/%D0%A0%D0%B5%D1%87%D0%BD%D0%B8%D0%BA-%D0%BD%D0%B0-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B8%D1%82%D0%B5).
